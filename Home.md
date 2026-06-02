@@ -46,7 +46,7 @@ Before closing, Theo reviews the day. One completion date was promised without c
     - [NFR2: The queue will be easy to read for employees.](https://github.com/K01t0N/CS690-Project/issues/10)
         - Low priority: Once the queue is built, the interface can be made more user-friendly for employees to read.
 - UC4: Organize orders/repairs based on completion date or special instructions
-    - FR7: The queue will provide sorting and grouping options based on completion date or additional requirements](https://github.com/K01t0N/CS690-Project/issues/11)
+    - [FR7: The queue will provide sorting and grouping options based on completion date or additional requirements](https://github.com/K01t0N/CS690-Project/issues/11)
         - Low priority: By default, orders will appear by when they were first ordered (like a queue). This will provide additional display options for employees.
     - [FR8: The queue will add additional instructions to orders that require privacy handling](https://github.com/K01t0N/CS690-Project/issues/12)
         - Medium priority: This will ensure that orders waiting on an item or require further steps get what they need
