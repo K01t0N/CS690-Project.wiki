@@ -66,3 +66,8 @@ Before closing, Theo reviews the day. One completion date was promised without c
 ## Constraints
 1. The UI will be console-based.
 2. I have to use the latest version of dotnet (currently 10).
+
+## Prototype
+
+<img width="508" height="364" alt="Prototype_0" src="https://github.com/user-attachments/assets/9a70e042-0c6b-42e2-bbdb-84d22b9ee77f" />
+<img width="584" height="367" alt="Prototype_1" src="https://github.com/user-attachments/assets/45a68add-8334-46fb-9e6b-d86c4e1fea1a" />
