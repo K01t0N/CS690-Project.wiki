@@ -45,18 +45,21 @@ Before closing, Theo reviews the day. One completion date was promised without c
         - Medium priority: While important, the queue of orders itself needs to be added first.
     - [NFR2: The queue will be easy to read for employees.](https://github.com/K01t0N/CS690-Project/issues/10)
         - Low priority: Once the queue is built, the interface can be made more user-friendly for employees to read.
-- UC4: Organize orders/repairs based on completion date or special instructions
     - [FR7: The queue will provide sorting and grouping options based on completion date or additional requirements](https://github.com/K01t0N/CS690-Project/issues/11)
         - Low priority: By default, orders will appear by when they were first ordered (like a queue). This will provide additional display options for employees.
-    - [FR8: The queue will add additional instructions to orders that require privacy handling](https://github.com/K01t0N/CS690-Project/issues/12)
-        - Medium priority: This will ensure that orders waiting on an item or require further steps get what they need
+
+- UC4: Approve order requests
+    - [FR8: Upon approval, the queue will add additional instructions to orders that require privacy handling](https://github.com/K01t0N/CS690-Project/issues/12)
+        - Medium priority: This will ensure that orders waiting on an item or require further steps get what they need.
+    - [FR10: The system will calculate a completion date based off the existing orders in the queue.](https://github.com/K01t0N/CS690-Project/issues/14)
+        - Low Priority: A completion date can be decided manually, so this can be a later addition.
+
 - UC5: Update customers on the status of their orders
     - [FR9: A manager will confirm that the order is finished and ready](https://github.com/K01t0N/CS690-Project/issues/13)
         - High priority: Customers need to know when an order is done
-    - [FR10: The status of an order will be updated by a manager when each task is completed.](https://github.com/K01t0N/CS690-Project/issues/14)
-        - High priority: Customers need an easy way to see if their order is finished
     - [FR11: After the customer gets their device, a manager will remove the customer’s order from the queue](https://github.com/K01t0N/CS690-Project/issues/15)
         - High priority: The queue needs to be clean and organized so orders can be processed more efficiently.
+
 - UC6: Create and delete employees to/from managers
     - [FR12: A manager will create a new employee](https://github.com/K01t0N/CS690-Project/issues/16)
         - Medium Priority: While creating employees can be done manually, this helps simplify the process, reducing potential bugs.
