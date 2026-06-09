@@ -51,7 +51,7 @@ Before closing, Theo reviews the day. One completion date was promised without c
 - UC4: Approve order requests
     - [FR8: Upon approval, the queue will add additional instructions to orders that require privacy handling](https://github.com/K01t0N/CS690-Project/issues/12)
         - Medium priority: This will ensure that orders waiting on an item or require further steps get what they need.
-    - [FR10: The system will calculate a completion date based off the existing orders in the queue.](https://github.com/K01t0N/CS690-Project/issues/14)
+    - [FR10: The system will calculate a completion date based off the existing orders in the queue.](https://github.com/K01t0N/CS690-Project/issues/18)
         - Low Priority: A completion date can be decided manually, so this can be a later addition.
 
 - UC5: Update customers on the status of their orders
