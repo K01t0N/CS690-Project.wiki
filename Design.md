@@ -79,5 +79,4 @@ Manager
 ## Architecture Diagram
 Made in Excalidraw
 
-<img width="696" height="231" alt="architecture" src="https://github.com/user-attachments/assets/149f2ed9-f589-4a47-b131-11c4b3a8ba08" />
-
+<img width="1144" height="200" alt="architecture" src="https://github.com/user-attachments/assets/e095bc22-9130-4ee2-9313-f433ba6cea37" />
