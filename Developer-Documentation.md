@@ -26,6 +26,8 @@ If the tests pass, the development environment is successful.
     * `cd Project/Program cd into program`
     * `dotnet run`
 
+### Making a Release
+
 * Do the following inside the solution directory:
     * `dotnet publish`
     * `zip -r Project.zip *` to create the zip file of the executables
