@@ -66,6 +66,8 @@ If the order status is `not started`, this means no one is assigned to the order
 
 If the order status is `started` and the current employee is not assigned to the order, only the option `Join Order` is added to the menu options. This simply adds the current user to the order and does not change the status of the order.
 
+<img width="381" height="276" alt="employee_select_join_order" src="https://github.com/user-attachments/assets/fcb8811a-14ce-4213-a069-3de855b1386d" />
+
 ### Leave Order
 
 If the order status is `started` and the current employee is assigned to the order, the options `Finish Order` and `Leave Order` will both be added to the menu options. `Finish Order` changes the order status to `waiting for approval`, and the order will wait for a manager to approve that the order is completed. `Leave Order` will remove the current employee from the order. If the only employee assigned to an order selects `Finish Order`, the status of the order will change back to `not started`.
@@ -100,7 +102,7 @@ When asked what to do, select `Manage Orders`.
 
 The order menu is nearly identical to the requests menu.
 
-<img width="645" height="246" alt="select_order" src="https://github.com/user-attachments/assets/6a93335a-6506-4862-a12f-1d5ae7ea57d6" />
+<img width="645" height="246" alt="manager_select_order" src="https://github.com/user-attachments/assets/6a93335a-6506-4862-a12f-1d5ae7ea57d6" />
 
 When managing orders, depending on the order status, there are four options: `Finish Order`, `Deliver Order`, `Remove Order`, and `back`. Back returns to the list of orders.
 
@@ -113,6 +115,8 @@ When one or more employees finish an order, it gets sent for a manager to review
 ### Remove Order
 
 Deletes an order that is waiting for approval.
+
+<img width="380" height="264" alt="manager_select_remove_order" src="https://github.com/user-attachments/assets/4bbfe788-a044-4bb0-b550-35bc766b00fc" />
 
 ### Deliver Order
 
