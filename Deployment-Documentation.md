@@ -10,7 +10,7 @@ This document lays out the process for running and maintaining the application.
 
 ### Running the Application
 
-* Install [.NET Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/8.0).
+* Install [.NET Runtime](https://dotnet.microsoft.com/en-us/download).
 * Go inside the unzipped directory.
 * Run this command in terminal:
     * `dotnet Project.dll`
