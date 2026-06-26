@@ -82,6 +82,14 @@ If the status of an order is `waiting approval`, no actions are allowed from an 
 
 ### Manage Requests
 
+When selecting a mode, select `manager`.
+
+<img width="196" height="148" alt="select_mode_manager" src="https://github.com/user-attachments/assets/005ab258-e62a-45e9-8a85-66f48b7ab82b" />
+
+When asked what to do, select `Manage Requests`.
+
+<img width="263" height="137" alt="manage_requests" src="https://github.com/user-attachments/assets/8e95af94-088a-4cef-ae00-a8c363e63297" />
+
 When a customer creates a new order, the status of the order will be `request`, indicating it has not been approved yet. When selecting a mode, select `manager`. When asked to select a task, select `Manage Requests`. This will display requests similar to how orders are shown to employees.
 
 <img width="618" height="227" alt="select_request" src="https://github.com/user-attachments/assets/9542cab5-0206-424b-91cf-a60dead4c465" />
@@ -89,6 +97,14 @@ When a customer creates a new order, the status of the order will be `request`, 
 Requests can either be accepted or rejected. `Accept` changes the status of the order to `not started` and employees will be able to add themselves to the order. `Reject` deletes the request.
 
 <img width="390" height="238" alt="approve_request" src="https://github.com/user-attachments/assets/e66b34ee-fd89-44e2-ba24-90fe6f7e70f6" />
+
+### Accepting a Request and Setting a Completion Date
+
+When a request is created, the completion date is set to the default date value, according to Csharp’s default. After selecting to approve a request, a manager will be asked to either give the order a date suggested by the system, or enter a custom date for completion.
+
+This is how the suggested date is calculated: `orders.json` contains a key `“defaultDays”`, which is set to `3.0` by default. If no orders are in the queue before approving the order, the suggested date will be the current local day plus the number of default days. If there are orders in the queue before approving a request, the suggested date will be the latest date from the list of orders, plus the number of default days. The value of `defaultDays` in `orders.json` can be changed to any value (in days). However, it must be a double data type (decimal or integer followed by a decimal and zero).
+
+<img width="303" height="212" alt="date" src="https://github.com/user-attachments/assets/acd410e1-b3d7-40b5-b1f9-17ddf46b8999" />
 
 ### Manage Orders
 
@@ -98,7 +114,7 @@ When selecting a mode, select `manager`.
 
 When asked what to do, select `Manage Orders`.
 
-<img width="297" height="173" alt="manager_select_orders" src="https://github.com/user-attachments/assets/d365b951-9e0b-4f3d-808f-b9844b220b4d" />
+<img width="263" height="143" alt="manage_orders" src="https://github.com/user-attachments/assets/ef0f89d8-4ce1-471e-bd84-a9ff9f1b0e43" />
 
 The order menu is nearly identical to the requests menu.
 
@@ -123,6 +139,20 @@ Deletes an order that is waiting for approval.
 After a manager approves an order is complete, the menu shows the option `Deliver Order` to indicate that the device needs to be returned to the customer. After this happens, the manager selects `Deliver Order`, and the order is deleted from the system.
 
 <img width="447" height="286" alt="order_delivered" src="https://github.com/user-attachments/assets/5905b725-30e8-46b7-84c9-4515387a5ec9" />
+
+### Manage Employees
+
+When selecting a mode, select `manager`.
+
+<img width="196" height="148" alt="select_mode_manager" src="https://github.com/user-attachments/assets/005ab258-e62a-45e9-8a85-66f48b7ab82b" />
+
+When asked what to do, select `Manage Employees`.
+
+<img width="265" height="144" alt="manage_employees" src="https://github.com/user-attachments/assets/c2449c2d-cee5-4de8-8b03-66c5403b6cf0" />
+
+From here, a manager can either select an employee to remove, select “New Employee” to add a new employee, or “end” to end the program. When entering a new employee name, the system will prevent “New Employee” and “end” as valid employee names, as these would affect the logic of the UI.
+
+<img width="620" height="221" alt="new_employee" src="https://github.com/user-attachments/assets/1602f7c6-0f60-463d-bede-2b7d6f346bef" />
 
 ## Other Notes
 
