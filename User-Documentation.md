@@ -42,7 +42,7 @@ Enter the number of the order that you received when you first placed the order.
 
 When selecting a mode, select `employee`.
 
-<img width="231" height="153" alt="select_mode_employee" src="https://github.com/user-attachments/assets/b79fac4c-efcb-4bf8-be35-87a1ab40586a" />
+<img width="849" height="178" alt="select_order" src="https://github.com/user-attachments/assets/c9e65fda-b9af-47f9-97ea-8fdec74330e3" />
 
 If no employees are currently in the system, you will be prevented access into the employee mode. If there are employees in the system, select an employee name from the list.
 
@@ -77,6 +77,12 @@ If the order status is `started` and the current employee is assigned to the ord
 ### Orders Waiting for Approval
 
 If the status of an order is `waiting approval`, no actions are allowed from an employee. Only a manager can either mark an order as complete or delete the order.
+
+### Sorting Orders (Employees)
+
+By default, orders are sorted by their completion date ascending. To change how the orders are sorted, select `Sort Options`. From here, different sorting options are available. This includes ID, date, and name, both ascending and descending.
+
+<img width="385" height="210" alt="sort_by" src="https://github.com/user-attachments/assets/ff22bcd7-8eb9-4221-a067-a19074fca8fe" />
 
 ## For Managers
 
@@ -118,7 +124,7 @@ When asked what to do, select `Manage Orders`.
 
 The order menu is nearly identical to the requests menu.
 
-<img width="645" height="246" alt="manager_select_order" src="https://github.com/user-attachments/assets/6a93335a-6506-4862-a12f-1d5ae7ea57d6" />
+<img width="849" height="178" alt="select_order" src="https://github.com/user-attachments/assets/65428dd7-bced-4d6b-9e2f-b62b0250a3c2" />
 
 When managing orders, depending on the order status, there are four options: `Finish Order`, `Deliver Order`, `Remove Order`, and `back`. Back returns to the list of orders.
 
@@ -139,6 +145,12 @@ Deletes an order that is waiting for approval.
 After a manager approves an order is complete, the menu shows the option `Deliver Order` to indicate that the device needs to be returned to the customer. After this happens, the manager selects `Deliver Order`, and the order is deleted from the system.
 
 <img width="447" height="286" alt="order_delivered" src="https://github.com/user-attachments/assets/5905b725-30e8-46b7-84c9-4515387a5ec9" />
+
+### Sorting Orders (Managers)
+
+By default, orders are sorted by their completion date ascending. To change how the orders are sorted, select `Sort Options`. From here, different sorting options are available. This includes ID, date, and name, both ascending and descending.
+
+<img width="385" height="210" alt="sort_by" src="https://github.com/user-attachments/assets/ff22bcd7-8eb9-4221-a067-a19074fca8fe" />
 
 ### Manage Employees
 
