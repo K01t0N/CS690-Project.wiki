@@ -20,7 +20,7 @@ When asked what to do, select `New Order`.
 
 Of the available options, choose the one that best matches your device’s problem.
 
-<img width="341" height="215" alt="order_type" src="https://github.com/user-attachments/assets/5f291f46-cef2-47b9-a82c-a47a17110887" />
+<img width="317" height="207" alt="repair_type" src="https://github.com/user-attachments/assets/1a975887-edc9-4556-83f9-f63df3b37e69" />
 
 After this, enter the name of your device, as well as your name. You will then receive a number that uniquely identifies your order. Write it down so you can view the status of it later. The request will not be seen with the rest of the orders until a manager first approves the request.
 
@@ -100,9 +100,15 @@ When selecting a mode, select `manager`.
 
 When asked what to do, select `Manage Requests`.
 
-<img width="263" height="137" alt="manage_requests" src="https://github.com/user-attachments/assets/8e95af94-088a-4cef-ae00-a8c363e63297" />
+<img width="263" height="137" alt="select_manage_requests" src="https://github.com/user-attachments/assets/8e95af94-088a-4cef-ae00-a8c363e63297" />
 
-When a customer creates a new order, the status of the order will be `request`, indicating it has not been approved yet. When selecting a mode, select `manager`. When asked to select a task, select `Manage Requests`. This will display requests similar to how orders are shown to employees. Requests can either be accepted or rejected. `Accept` changes the status of the order to `not started` and employees will be able to add themselves to the order. `Reject` deletes the request.
+When a customer creates a new order, the status of the order will be `request`, indicating it has not been approved yet. When selecting a mode, select `manager`. When asked to select a task, select `Manage Requests`. This will display requests similar to how orders are shown to employees.
+
+<img width="514" height="291" alt="manage_requests" src="https://github.com/user-attachments/assets/9a845d22-a89a-4131-9f45-e0c024cfaf85" />
+
+### Accept or Reject a Request
+
+Requests can either be accepted or rejected. `Accept` changes the status of the order to `not started` and employees will be able to add themselves to the order. `Reject` deletes the request.
 
 <img width="688" height="234" alt="approve_reject_request" src="https://github.com/user-attachments/assets/b3c110d6-71fd-4556-b6df-7bd939488c79" />
 
