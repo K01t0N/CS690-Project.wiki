@@ -42,7 +42,7 @@ Enter the number of the order that you received when you first placed the order.
 
 When selecting a mode, select `employee`.
 
-<img width="849" height="178" alt="select_order" src="https://github.com/user-attachments/assets/c9e65fda-b9af-47f9-97ea-8fdec74330e3" />
+<img width="231" height="153" alt="select_mode_employee" src="https://github.com/user-attachments/assets/509886c5-3aae-487c-ba3c-b9ccc8defd63" />
 
 If no employees are currently in the system, you will be prevented access into the employee mode. If there are employees in the system, select an employee name from the list.
 
@@ -50,29 +50,35 @@ If no employees are currently in the system, you will be prevented access into t
 
 If no orders are currently in the system, the program will indicate this and the program will only have an end choice. Requests created by customers will not appear as orders until they are approved by a manager. If there are orders in the system, you will be shown these orders in a list.
 
-<img width="645" height="246" alt="select_order" src="https://github.com/user-attachments/assets/71d16f4a-1261-40b6-9d83-2ecf2dbcad59" />
+<img width="763" height="330" alt="order_queue" src="https://github.com/user-attachments/assets/2245621d-4de9-42eb-8061-d38929455de3" />
 
 Orders appear on the console in a tabular format. The leftmost `column` is the order id, followed by the type (problem), then the device and name. Select which order you want to work on, or select `end` to end the program. After selecting an order, you will be shown different tasks to choose from based on the status of the order. The menu will always have a `back` option to view other orders or end the program.
 
-<img width="429" height="288" alt="employee_select_order_back" src="https://github.com/user-attachments/assets/0eb0af15-f1e4-42f0-9f34-aea74d4c6509" />
+### Start and Join Order
 
-### Start Order
+If the order status is `not started`, this means no one is assigned to the order, either because the order hasn’t been started yet or an employee left the order. Selecting `start order` changes the order status to `started`. It also adds the current employee name of the user to the list of employees for that order. If the order status is `started` and the current employee is not assigned to the order, only the option `Join Order` is added to the menu options. This simply adds the current user to the order and does not change the status of the order.
 
-If the order status is `not started`, this means no one is assigned to the order, either because the order hasn’t been started yet or an employee left the order. Selecting `start order` changes the order status to `started`. It also adds the current employee name of the user to the list of employees for that order.
+<img width="904" height="451" alt="employee_start_order" src="https://github.com/user-attachments/assets/eb2b2ad7-74f5-48b1-9d77-4f77f94e5fca" />
 
-<img width="503" height="306" alt="employee_select_start_order" src="https://github.com/user-attachments/assets/63da9153-ff38-488b-b806-3c2e56c35908" />
-
-### Join Order
-
-If the order status is `started` and the current employee is not assigned to the order, only the option `Join Order` is added to the menu options. This simply adds the current user to the order and does not change the status of the order.
-
-<img width="381" height="276" alt="employee_select_join_order" src="https://github.com/user-attachments/assets/fcb8811a-14ce-4213-a069-3de855b1386d" />
-
-### Leave Order
+### Leave Order and Finish Order
 
 If the order status is `started` and the current employee is assigned to the order, the options `Finish Order` and `Leave Order` will both be added to the menu options. `Finish Order` changes the order status to `waiting for approval`, and the order will wait for a manager to approve that the order is completed. `Leave Order` will remove the current employee from the order. If the only employee assigned to an order selects `Finish Order`, the status of the order will change back to `not started`.
 
-<img width="411" height="307" alt="employee_select_leave_order" src="https://github.com/user-attachments/assets/1d965c78-7ea2-49c4-8280-f4cfc1ebcfac" />
+### Completing Tasks
+
+Each order contains a series of tasks. Employees can start, join, leave, or finish a task, just like an order. Once a task is finished, it is sent to a manager to review before the next task in the series is available. Select an option and confirm with “Yes”.
+
+<img width="896" height="420" alt="employee_start_task" src="https://github.com/user-attachments/assets/d2efa846-21b8-41e2-90e2-536df4009adb" />
+
+### Data Handling Instructions (Employees)
+
+Depending on the type of order, there may be additional instructions involving proper handling of data. If an order has this, it will be indicated in the rightmost column of the order queue.
+
+<img width="763" height="330" alt="order_queue_additional_instructions" src="https://github.com/user-attachments/assets/0fa4652b-153e-4066-b4b2-d6b931ea2af4" />
+
+When viewing the order, the additional instructions will be listed.
+
+<img width="1004" height="499" alt="additional_instructions" src="https://github.com/user-attachments/assets/c7250d56-e4ff-4358-9d5a-5da7ee177f94" />
 
 ### Orders Waiting for Approval
 
@@ -96,13 +102,9 @@ When asked what to do, select `Manage Requests`.
 
 <img width="263" height="137" alt="manage_requests" src="https://github.com/user-attachments/assets/8e95af94-088a-4cef-ae00-a8c363e63297" />
 
-When a customer creates a new order, the status of the order will be `request`, indicating it has not been approved yet. When selecting a mode, select `manager`. When asked to select a task, select `Manage Requests`. This will display requests similar to how orders are shown to employees.
+When a customer creates a new order, the status of the order will be `request`, indicating it has not been approved yet. When selecting a mode, select `manager`. When asked to select a task, select `Manage Requests`. This will display requests similar to how orders are shown to employees. Requests can either be accepted or rejected. `Accept` changes the status of the order to `not started` and employees will be able to add themselves to the order. `Reject` deletes the request.
 
-<img width="618" height="227" alt="select_request" src="https://github.com/user-attachments/assets/9542cab5-0206-424b-91cf-a60dead4c465" />
-
-Requests can either be accepted or rejected. `Accept` changes the status of the order to `not started` and employees will be able to add themselves to the order. `Reject` deletes the request.
-
-<img width="390" height="238" alt="approve_request" src="https://github.com/user-attachments/assets/e66b34ee-fd89-44e2-ba24-90fe6f7e70f6" />
+<img width="688" height="234" alt="approve_reject_request" src="https://github.com/user-attachments/assets/b3c110d6-71fd-4556-b6df-7bd939488c79" />
 
 ### Accepting a Request and Setting a Completion Date
 
@@ -128,23 +130,37 @@ The order menu is nearly identical to the requests menu.
 
 When managing orders, depending on the order status, there are four options: `Finish Order`, `Deliver Order`, `Remove Order`, and `back`. Back returns to the list of orders.
 
+<img width="1172" height="418" alt="manager_approve_task" src="https://github.com/user-attachments/assets/ee1add67-2c88-4f4b-9acd-1f7d4cd188b4" />
+
+### Approving Tasks
+
+Each order contains a series of tasks. Employees can start, join, leave, or finish a task, just like an order. Once a task is finished, it is sent to a manager to review before the next task in the series is available.
+
+To approve a task, select a task, then “Approve Task”. Each task must be approved before the next one is available to employees, and all tasks must be approved before employees can send the order for final approval.
+
+<img width="1172" height="418" alt="manager_approve_task" src="https://github.com/user-attachments/assets/a23680a9-9b88-4967-9e29-1006fbacaa0c" />
+
+### Data Handling Instructions (Managers)
+
+Depending on the type of order, there may be additional instructions involving proper handling of data. If an order has this, it will be indicated in the rightmost column of the order queue.
+
+<img width="763" height="330" alt="order_queue_additional_instructions" src="https://github.com/user-attachments/assets/0fa4652b-153e-4066-b4b2-d6b931ea2af4" />
+
+When viewing the order, the additional instructions will be listed.
+
+<img width="1004" height="499" alt="additional_instructions" src="https://github.com/user-attachments/assets/c7250d56-e4ff-4358-9d5a-5da7ee177f94" />
+
 ### Finish Order
 
-When one or more employees finish an order, it gets sent for a manager to review one last time. `Finish Order` changes the status of an order from `waiting approval` to `finished`, which lets the customer know their device is ready to be picked up.
+When one or more employees finish an order, it gets sent for a manager to review one last time. `Finish Order` changes the status of an order from `waiting approval` to `finished`, which lets the customer know their device is ready to be picked up. `Remove Order` deletes an order at any given time.
 
-<img width="520" height="326" alt="manager_select_finish_order" src="https://github.com/user-attachments/assets/97e7dccd-71cb-4477-89b5-7afd3b3f9863" />
-
-### Remove Order
-
-Deletes an order that is waiting for approval.
-
-<img width="380" height="264" alt="manager_select_remove_order" src="https://github.com/user-attachments/assets/4bbfe788-a044-4bb0-b550-35bc766b00fc" />
+<img width="1054" height="373" alt="manager_finish_order" src="https://github.com/user-attachments/assets/c882d94f-d11c-481c-b904-b782fbf269bd" />
 
 ### Deliver Order
 
 After a manager approves an order is complete, the menu shows the option `Deliver Order` to indicate that the device needs to be returned to the customer. After this happens, the manager selects `Deliver Order`, and the order is deleted from the system.
 
-<img width="447" height="286" alt="order_delivered" src="https://github.com/user-attachments/assets/5905b725-30e8-46b7-84c9-4515387a5ec9" />
+<img width="1041" height="443" alt="manager_deliver_order" src="https://github.com/user-attachments/assets/446c7a53-404c-460b-b61a-7165010d9491" />
 
 ### Sorting Orders (Managers)
 
@@ -164,7 +180,7 @@ When asked what to do, select `Manage Employees`.
 
 From here, a manager can either select an employee to remove, select “New Employee” to add a new employee, or “end” to end the program. When entering a new employee name, the system will prevent “New Employee” and “end” as valid employee names, as these would affect the logic of the UI.
 
-<img width="620" height="221" alt="new_employee" src="https://github.com/user-attachments/assets/1602f7c6-0f60-463d-bede-2b7d6f346bef" />
+<img width="645" height="323" alt="manage_employees" src="https://github.com/user-attachments/assets/cffa0c78-9132-4be9-a5dd-810dff866b99" />
 
 ## Other Notes
 
